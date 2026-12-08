@@ -1,0 +1,75 @@
+﻿3.208 Dépenses et recettes des départements (S131312) (*);;;;;;;;
+;;;;;;;;
+;;2019;2020;2021;2022;2023;2024;2025
+;DEPENSES ;;;;;;;
+;Dépenses de fonctionnement;15,9;16,3;16,6;17,3;18,2;18,8;18,7
+;Consommation intermédiaire (P2);3,7;3,8;3,9;3,9;3,9;4,0;3,8
+;Rémunération des salariés (D1);12,1;12,3;12,6;13,2;14,2;14,6;14,8
+;Autres impôts sur la production (D29);0,1;0,1;0,1;0,1;0,2;0,2;0,2
+;Revenus de la propriété autres que les intérêts (D4 hors D41);0,0;0,0;0,0;0,0;0,0;0,0;0,0
+;Impôts courants sur le revenu et le patrimoine (D5);0,0;0,0;0,0;0,0;0,0;0,0;0,0
+; ;;;;;;;
+;Intérêts (D41);0,3;0,3;0,2;0,3;1,0;1,0;0,9
+; ;;;;;;;
+;Prestations et autres transferts;43,5;44,5;44,9;45,9;48,2;50,0;50,7
+;Prestations sociales autres que transferts sociaux en nature (D62);12,2;14,2;13,0;12,1;12,7;13,4;12,7
+;Transferts sociaux en nature de produits marchands (D632);9,5;7,7;9,0;9,5;9,8;9,9;10,9
+;Subventions (D3);0,5;0,6;0,5;0,6;0,6;0,5;0,5
+;Transferts courants entre administrations publiques (D73) ;5,9;6,0;6,0;6,3;6,6;6,8;6,7
+;Autres transferts courants (D7 hors D73);11,6;12,0;12,3;13,2;14,2;15,1;15,6
+;Transferts en capital à payer (D9p hors D995p);3,9;3,9;4,1;4,2;4,4;4,4;4,3
+; ;;;;;;;
+;Acquisitions moins cessions d'actifs non financiers;6,8;6,9;7,7;8,6;8,8;8,7;7,6
+;Formation brute de capital fixe (P51g);6,7;6,8;7,5;8,5;8,8;8,7;7,6
+;Autres acquisitions moins cessions d'actifs non financiers (P52, P53, NP);0,1;0,1;0,1;0,1;0,1;0,1;0,0
+; ;;;;;;;
+;Total des dépenses;66,6;68,0;69,5;72,1;76,3;78,6;77,9
+; dont (a) - Cotisations sociales imputées (D122);0,1;0,1;0,1;0,1;0,1;0,1;0,1
+; dont (b) - Capitalisation de la production pour emploi final propre (P51g);0,0;0,0;0,0;0,2;0,2;0,2;0,2
+; dont (c) - Crédits d'impôts enregistrés en dépenses (**);0,0;0,0;0,0;0,0;0,0;0,0;0,0
+; Dépenses hors éléments imputés (a, b et c) (***);66,5;67,8;69,4;71,8;75,9;78,2;77,6
+; ;;;;;;;
+;RECETTES;;;;;;;
+;Recettes de production;1,4;1,3;1,5;1,5;1,5;1,6;1,6
+;Production des branches marchandes et ventes résiduelles (P11);1,2;1,1;1,2;1,2;1,3;1,3;1,3
+;Production pour emploi final propre (P12);0,2;0,2;0,2;0,2;0,2;0,2;0,2
+;Paiements partiels des ménages (partie du P13);0,0;0,0;0,0;0,0;0,0;0,1;0,1
+;Autres subventions sur la production (D39);0,0;0,0;0,0;0,0;0,0;0,0;0,0
+; ;;;;;;;
+;Revenus de la propriété;0,1;0,1;0,2;0,2;0,2;0,3;0,3
+;Intérêts (D41);0,0;0,0;0,0;0,0;0,0;0,0;0,0
+;Revenus de la propriété autres que les intérêts (D4 hors D41);0,1;0,1;0,1;0,2;0,2;0,3;0,2
+; ;;;;;;;
+;Impôts et cotisations sociales;44,5;43,9;48,2;50,1;48,2;48,0;51,1
+;Impôts sur la production et les importations (D2);44,0;43,2;47,5;50,1;47,6;47,3;50,4
+;Impôts courants sur le revenu et le patrimoine (D5);0,1;0,1;0,1;0,1;0,1;0,1;0,2
+;Impôts en capital à recevoir (D91r);0,0;0,0;0,0;0,0;0,0;0,0;0,0
+;Transferts de recettes fiscales (D733);0,3;0,5;0,6;-0,2;0,4;0,4;0,4
+;Cotisations sociales nettes (D61);0,1;0,1;0,1;0,1;0,1;0,1;0,1
+;Impôts et cotisations dus non recouvrables nets (D995r);0,0;0,0;0,0;0,0;0,0;0,0;0,0
+; ;;;;;;;
+;Autres transferts;21,0;21,4;21,1;21,8;22,9;22,9;23,0
+;Transferts courants entre administrations publiques (D73 hors D733);18,3;18,8;18,2;18,5;19,1;19,1;19,7
+;Autres transferts courants (D7 hors D73);0,7;0,6;0,8;0,8;0,9;0,9;0,7
+;Transferts en capital (D9r hors D91r, D995r);2,0;2,0;2,2;2,4;3,0;2,9;2,6
+; ;;;;;;;
+;Total des recettes;67,1;66,7;71,0;73,6;72,9;72,8;76,0
+; dont (a) - Cotisations sociales imputées (D612);0,1;0,1;0,1;0,1;0,1;0,1;0,1
+; dont (b) - Production pour emploi final propre (P12);0,2;0,2;0,2;0,2;0,2;0,2;0,2
+; dont (c') - Crédits d'impôts enregistrés en recettes (**);0,0;0,0;0,0;0,0;0,0;0,0;0,0
+; Recettes hors éléments imputés (a,b et c') (***);66,8;66,4;70,7;73,3;72,6;72,4;75,6
+; ;;;;;;;
+;SOLDES;;;;;;;
+;Epargne brute (B8g);9,2;7,7;11,1;11,9;6,9;4,5;7,3
+;Capacité (+) ou besoin (-) de financement (B9NF);0,5;-1,2;1,5;1,5;-3,4;-5,7;-2,0
+;;;;;;;;
+;Milliards d'euros;;;;;;;
+;;;;;;;;
+;Source : Comptes nationaux - Base 2020, Insee;;;;;;;
+;;;;;;;;
+;(*) Les intérêts (D41), les transferts courants entre administrations (D73 hors D733) et les transferts en capital (D9 hors D91 et D995) sont consolidés des transferts internes aux sous-secteurs.;;;;;;;
+;(**) En comptabilité nationale, les crédits d'impôts restituables sont enregistrés en dépenses de subventions, de prestations sociales ou de transferts courants ou en capital (D3, D6, D7 et D9) ;;;;;;;
+;même lorsqu'en pratique ils viennent réduire l'impôt dû par le contribuable. Ce traitement a pour contrepartie une recette d'impôts sur le revenu (D51) supplémentaire.;;;;;;;
+;(***) L'enregistrement en comptabilité nationale des cotisations sociales imputées et de la production pour emploi final propre entraine un double compte de certaines recettes et dépenses. ;;;;;;;
+;De même, le traitement des crédits d'impôts restituables (voir (**)) conduit à l'enregistrement de flux de recettes et dépenses sans équivalent monétaire effectif. Attention, les montants enregistrés une année donnée ;;;;;;;
+;au titre des crédits d'impôts en dépenses (c) et en recettes (c') peuvent différer en raison d'un décalage entre les dates d'enregistrement des recettes et des dépenses. Par nature, ce décalage est en moyenne nul sur une longue période.;;;;;;;
